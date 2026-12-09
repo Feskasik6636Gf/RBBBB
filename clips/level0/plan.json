@@ -1,0 +1,2386 @@
+{
+ "cast": {
+  "hero": "red",
+  "jax": "jax",
+  "mia": "mia",
+  "kai": "kai",
+  "nora": "nora",
+  "theo": "theo",
+  "ben": "ben",
+  "teacher": "teacher",
+  "head": "principal",
+  "lily": "lily"
+ },
+ "beats": [
+  {
+   "text": "In this world, the higher your level, the stronger you become.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -11,
+     0,
+     10
+    ],
+    "mia": [
+     9,
+     -1,
+     -10
+    ],
+    "kai": [
+     -2,
+     2,
+     0
+    ],
+    "hero": [
+     16,
+     1,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "jump",
+     "at": "w0",
+     "dx": 9,
+     "dy": 0,
+     "height": 6
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": "w2",
+     "dx": 7,
+     "dy": -1,
+     "height": 5
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "hero",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "jump",
+     "at": "w8",
+     "dx": -2,
+     "dy": 0,
+     "height": 7
+    }
+   ],
+   "signs": [
+    {
+     "text": "LV 9",
+     "over": "jax",
+     "show": "w0",
+     "color": "#ef4444"
+    },
+    {
+     "text": "LV 7",
+     "over": "kai",
+     "show": "w1",
+     "color": "#f59e0b"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w0",
+     0.6
+    ],
+    [
+     "ui_pop",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "follow": true
+    },
+    {
+     "at": 0.9,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -18,
+     "follow": true
+    },
+    {
+     "at": 1.7,
+     "on": [
+      "jax",
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 8
+    },
+    {
+     "at": 2.6,
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "But I was born with level zero, and even the weakest monsters are stronger than me.",
+   "set": "school_front",
+   "place": {
+    "hero": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w0",
+     "face": "sad"
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug",
+     "face": "sad"
+    },
+    {
+     "who": "hero",
+     "do": "shock",
+     "at": "w11"
+    },
+    {
+     "who": "hero",
+     "do": "fall_back",
+     "at": "w13"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LV 0",
+     "over": "hero",
+     "show": "w4",
+     "color": "#9ca3af"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "m",
+     "style": "beetle",
+     "at": [
+      -12,
+      0.5,
+      -90
+     ],
+     "scale": 1.1,
+     "walk": [
+      [
+       "w10",
+       -6,
+       1.5
+      ]
+     ],
+     "speed": 6
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 24
+    },
+    {
+     "at": 1.46,
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -24
+    },
+    {
+     "at": 2.93,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    }
+   ]
+  },
+  {
+   "text": "At school, level one students can lift cars, while level ten students can destroy buildings.",
+   "set": "school_front",
+   "place": {
+    "jax": [
+     -4,
+     0,
+     0
+    ],
+    "kai": [
+     8,
+     0.5,
+     -10
+    ],
+    "hero": [
+     -16,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w10",
+     "pose": "flex_r",
+     "face": "angry"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w0",
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": "w13",
+     "dx": -2,
+     "dy": 0,
+     "height": 3
+    }
+   ],
+   "signs": [
+    {
+     "text": "LV 1",
+     "over": "jax",
+     "show": "w3",
+     "color": "#22c55e"
+    },
+    {
+     "text": "LV 10",
+     "over": "kai",
+     "show": "w9",
+     "color": "#ef4444"
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -6,
+      -1.5,
+      4.2
+     ],
+     "size": [
+      5,
+      2.4,
+      1.6
+     ],
+     "color": "#dc2626",
+     "name": "car"
+    },
+    {
+     "pos": [
+      11,
+      -3,
+      0
+     ],
+     "size": [
+      5,
+      5,
+      9
+     ],
+     "color": "#6b7280",
+     "name": "building"
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w5",
+     0.6
+    ],
+    [
+     "punch",
+     "w14",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "jax",
+      "kai",
+      "hero"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -24
+    },
+    {
+     "at": 1.82,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": 3.6,
+     "on": "prop:building",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": 3.63,
+     "on": [
+      "jax",
+      "kai",
+      "hero"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -14
+    }
+   ]
+  },
+  {
+   "text": "I can barely defeat a training dummy.",
+   "set": "baseplate",
+   "place": {
+    "hero": [
+     -4,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "run",
+     "at": "w0",
+     "to": [
+      -1.5,
+      3
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w2",
+     "pose": "flex_r",
+     "face": "angry"
+    },
+    {
+     "who": "hero",
+     "do": "fall",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      1,
+      0,
+      0
+     ],
+     "size": [
+      1,
+      1,
+      4.5
+     ],
+     "color": "#d4a373",
+     "name": "dummy"
+    }
+   ],
+   "sfx": [
+    [
+     "punch_light",
+     "w3",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:dummy",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 0.7,
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": -18,
+     "follow": true
+    },
+    {
+     "at": 1.3,
+     "on": [
+      "hero",
+      "prop:dummy"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Every year, the academy holds a monster test.",
+   "set": "school_front",
+   "place": {
+    "head": [
+     0,
+     0,
+     0
+    ],
+    "teacher": [
+     8,
+     0.5,
+     -20
+    ],
+    "hero": [
+     -8,
+     1,
+     20
+    ],
+    "mia": [
+     -14,
+     2,
+     10
+    ],
+    "jax": [
+     22,
+     2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      10
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "MONSTER TEST",
+     "pos": [
+      0,
+      -1,
+      7.5
+     ],
+     "show": "w4",
+     "color": "#f43f5e"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "head",
+      "teacher",
+      "hero",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -14
+    },
+    {
+     "at": 1.27,
+     "on": "head",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A creature suddenly breaks through the arena wall and everyone panics.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     -3,
+     6,
+     0
+    ],
+    "mia": [
+     -10,
+     7,
+     10
+    ],
+    "jax": [
+     9,
+     7,
+     -10
+    ],
+    "nora": [
+     5,
+     10,
+     0
+    ],
+    "teacher": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "at": "w8",
+     "to": [
+      -18,
+      10
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "at": "w8",
+     "to": [
+      18,
+      9
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "fall_back",
+     "at": "w9"
+    },
+    {
+     "who": "teacher",
+     "do": "shock",
+     "at": "w8"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "gatekeeper:reach:red",
+     "at": [
+      0,
+      -16,
+      0
+     ],
+     "scale": 1.2,
+     "z_keys": [
+      [
+       "w0",
+       -12
+      ],
+      [
+       "w5",
+       0
+      ]
+     ],
+     "walk": [
+      [
+       "w6",
+       0,
+       -8
+      ]
+     ],
+     "speed": 4
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w5",
+     1.0
+    ],
+    [
+     "fire_alarm",
+     "w9",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero",
+      "mia",
+      "jax",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.97,
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": 24
+    }
+   ]
+  },
+  {
+   "text": "The instructors attack together, but their strongest spells barely scratch it.",
+   "set": "maze_gate",
+   "place": {
+    "teacher": [
+     -6,
+     6,
+     0
+    ],
+    "head": [
+     6,
+     6,
+     0
+    ],
+    "hero": [
+     0,
+     10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "angry"
+    },
+    {
+     "who": "head",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      -8
+     ],
+     "face": "angry"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up",
+     "face": "angry"
+    },
+    {
+     "who": "head",
+     "do": "shock",
+     "at": "w9"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "gatekeeper:reach:red",
+     "at": [
+      0,
+      -8,
+      0
+     ],
+     "scale": 1.2
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -6,
+      5,
+      3
+     ],
+     "size": [
+      1,
+      1,
+      1
+     ],
+     "color": "#38bdf8",
+     "name": "spell"
+    },
+    {
+     "pos": [
+      6,
+      5,
+      3
+     ],
+     "size": [
+      1,
+      1,
+      1
+     ],
+     "color": "#f97316",
+     "name": "spell"
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w2",
+     0.5
+    ],
+    [
+     "hit_soft",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "teacher",
+      "head",
+      "hero"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 24
+    },
+    {
+     "at": 1.93,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": -24
+    }
+   ]
+  },
+  {
+   "text": "Then, the monster turns toward me.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "gatekeeper:reach:red",
+     "at": [
+      0,
+      -8,
+      180
+     ],
+     "scale": 1.2,
+     "walk": [
+      [
+       "w2",
+       0,
+       -4
+      ]
+     ],
+     "speed": 3
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -24
+    },
+    {
+     "at": 1.21,
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    }
+   ]
+  },
+  {
+   "text": "Run!",
+   "set": "maze_gate",
+   "place": {
+    "head": [
+     0,
+     4,
+     0
+    ],
+    "hero": [
+     5,
+     7,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "pose",
+     "at": "w0",
+     "pose": "hands_on_head",
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "run",
+     "at": "w0",
+     "to": [
+      5,
+      9
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w0",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "head",
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    }
+   ]
+  },
+  {
+   "text": "The head instructor screams, it can sense the weakest person!",
+   "set": "maze_gate",
+   "place": {
+    "head": [
+     0,
+     4,
+     0
+    ],
+    "teacher": [
+     8,
+     6,
+     -20
+    ],
+    "hero": [
+     -8,
+     7,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "pose",
+     "at": "w2",
+     "pose": "point",
+     "face": "shock"
+    },
+    {
+     "who": "teacher",
+     "do": "run",
+     "at": "w5",
+     "to": [
+      16,
+      12
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "head",
+      "teacher",
+      "hero"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -14
+    },
+    {
+     "at": 1.8,
+     "on": "head",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I try to escape, but the creature blocks my path.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     -3,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "run",
+     "at": "w1",
+     "to": [
+      3,
+      9
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "fall_back",
+     "at": "w7"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "gatekeeper:reach:red",
+     "at": [
+      12,
+      12,
+      0
+     ],
+     "scale": 1.2,
+     "walk": [
+      [
+       "w4",
+       4,
+       10
+      ]
+     ],
+     "speed": 9
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "hero",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": 1.3,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 22,
+     "follow": true
+    },
+    {
+     "at": 2.0,
+     "on": {
+      "x": 4,
+      "y": 10
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "My status window suddenly flickers.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w0",
+     "face": "worried"
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "at": "w2",
+     "turn": 20
+    }
+   ],
+   "signs": [
+    {
+     "text": "STATUS",
+     "over": "hero",
+     "show": "w2",
+     "color": "#38bdf8",
+     "z": 7.5
+    }
+   ],
+   "sfx": [
+    [
+     "ui_glitch",
+     "w3",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 24
+    }
+   ]
+  },
+  {
+   "text": "A message appears.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "look",
+     "at": "w0",
+     "nod": -10
+    }
+   ],
+   "signs": [
+    {
+     "text": "!!",
+     "over": "hero",
+     "show": "w0",
+     "color": "#fde047",
+     "z": 7.5
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w0",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -24
+    }
+   ]
+  },
+  {
+   "text": "Level zero detected, unlocking hidden ability.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w0",
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w4",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LV 0 DETECTED",
+     "over": "hero",
+     "show": "w0",
+     "color": "#f87171",
+     "z": 7.8
+    },
+    {
+     "text": "HIDDEN ABILITY UNLOCKED",
+     "pos": [
+      0,
+      8,
+      6.2
+     ],
+     "show": "w4",
+     "color": "#a78bfa",
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w4",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": 1.57,
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": -14
+    }
+   ]
+  },
+  {
+   "text": "Before I can read more, the monster lunges.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     9,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w0",
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "fall_back",
+     "at": "w6"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "gatekeeper:reach:red",
+     "at": [
+      0,
+      -6,
+      0
+     ],
+     "scale": 1.2,
+     "walk": [
+      [
+       "w5",
+       0,
+       -1
+      ]
+     ],
+     "speed": 22,
+     "pecks": [
+      "w7"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -14
+    },
+    {
+     "at": 1.14,
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I raise my hand.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     9,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      0,
+      -6
+     ],
+     "face": "angry"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "gatekeeper:reach:red",
+     "at": [
+      0,
+      2,
+      0
+     ],
+     "scale": 1.2
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w1",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The creature freezes in mid-air.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     9,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w0",
+     "pose": "point",
+     "face": "angry",
+     "keep": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "gatekeeper:reach:red",
+     "at": [
+      0,
+      4,
+      0
+     ],
+     "scale": 1.2,
+     "z_keys": [
+      [
+       "w0",
+       0
+      ],
+      [
+       "w3",
+       3
+      ]
+     ],
+     "hover": 0.0
+    }
+   ],
+   "sfx": [
+    [
+     "ui_maximize",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 24
+    }
+   ]
+  },
+  {
+   "text": "Then, its body breaks into glowing particles.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     9,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w0",
+     "pose": "point",
+     "face": "angry",
+     "keep": true
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "g",
+     "style": "gatekeeper:reach:red",
+     "at": [
+      0,
+      4,
+      0
+     ],
+     "scale": 1.2,
+     "z": 3,
+     "scale_keys": [
+      [
+       "w3",
+       1
+      ],
+      [
+       "w6",
+       0.02
+      ]
+     ]
+    },
+    {
+     "id": "f0",
+     "style": "firefly",
+     "at": [
+      -2.4000000000000004,
+      4,
+      0
+     ],
+     "scale": 0.8,
+     "z": 3.0,
+     "show": "w4",
+     "z_keys": [
+      [
+       "w4",
+       2
+      ],
+      [
+       "w7",
+       9
+      ]
+     ],
+     "hover": 0.4
+    },
+    {
+     "id": "f1",
+     "style": "firefly",
+     "at": [
+      -1.6,
+      4,
+      0
+     ],
+     "scale": 0.8,
+     "z": 3.5,
+     "show": "w4",
+     "z_keys": [
+      [
+       "w4",
+       2
+      ],
+      [
+       "w7",
+       10
+      ]
+     ],
+     "hover": 0.4
+    },
+    {
+     "id": "f2",
+     "style": "firefly",
+     "at": [
+      -0.8,
+      4,
+      0
+     ],
+     "scale": 0.8,
+     "z": 4.0,
+     "show": "w4",
+     "z_keys": [
+      [
+       "w4",
+       2
+      ],
+      [
+       "w7",
+       11
+      ]
+     ],
+     "hover": 0.4
+    },
+    {
+     "id": "f3",
+     "style": "firefly",
+     "at": [
+      0.0,
+      4,
+      0
+     ],
+     "scale": 0.8,
+     "z": 4.5,
+     "show": "w4",
+     "z_keys": [
+      [
+       "w4",
+       2
+      ],
+      [
+       "w7",
+       12
+      ]
+     ],
+     "hover": 0.4
+    },
+    {
+     "id": "f4",
+     "style": "firefly",
+     "at": [
+      0.8,
+      4,
+      0
+     ],
+     "scale": 0.8,
+     "z": 5.0,
+     "show": "w4",
+     "z_keys": [
+      [
+       "w4",
+       2
+      ],
+      [
+       "w7",
+       13
+      ]
+     ],
+     "hover": 0.4
+    },
+    {
+     "id": "f5",
+     "style": "firefly",
+     "at": [
+      1.6,
+      4,
+      0
+     ],
+     "scale": 0.8,
+     "z": 5.5,
+     "show": "w4",
+     "z_keys": [
+      [
+       "w4",
+       2
+      ],
+      [
+       "w7",
+       14
+      ]
+     ],
+     "hover": 0.4
+    },
+    {
+     "id": "f6",
+     "style": "firefly",
+     "at": [
+      2.4000000000000004,
+      4,
+      0
+     ],
+     "scale": 0.8,
+     "z": 6.0,
+     "show": "w4",
+     "z_keys": [
+      [
+       "w4",
+       2
+      ],
+      [
+       "w7",
+       15
+      ]
+     ],
+     "hover": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w4",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -24
+    },
+    {
+     "at": 1.47,
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 12
+    }
+   ]
+  },
+  {
+   "text": "Everyone stares at me.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     9,
+     0
+    ],
+    "mia": [
+     -11,
+     2,
+     20
+    ],
+    "jax": [
+     11,
+     2,
+     -20
+    ],
+    "nora": [
+     -6,
+     4,
+     10
+    ],
+    "teacher": [
+     6,
+     4,
+     -10
+    ],
+    "head": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "teacher",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "head",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero",
+      "mia",
+      "jax",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 12
+    }
+   ]
+  },
+  {
+   "text": "For the first time, my status screen changes.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w0",
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "STATUS",
+     "over": "hero",
+     "show": "w0",
+     "color": "#38bdf8",
+     "z": 7.5
+    }
+   ],
+   "sfx": [
+    [
+     "ui_toggle",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -14
+    },
+    {
+     "at": 1.42,
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "My level is still zero, but beneath it, a new title appears.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "face",
+     "at": "w0",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LV 0",
+     "over": "hero",
+     "show": "w0",
+     "color": "#9ca3af",
+     "z": 7.6
+    },
+    {
+     "text": "NEW TITLE",
+     "over": "hero",
+     "show": "w8",
+     "color": "#fde047",
+     "z": 9.0,
+     "size": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.91,
+     "on": "hero",
+     "size": "close",
+     "height": "chest",
+     "az": 24
+    }
+   ]
+  },
+  {
+   "text": "The original.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w0",
+     "pose": "both_arms_up",
+     "face": "grin"
+    }
+   ],
+   "signs": [
+    {
+     "text": "THE ORIGINAL",
+     "over": "hero",
+     "show": "w0",
+     "color": "#fde047",
+     "z": 8.0,
+     "size": 1.2
+    }
+   ],
+   "sfx": [
+    [
+     "ui_maximize",
+     "w0",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 24
+    }
+   ]
+  },
+  {
+   "text": "The academy's alarm begins blaring.",
+   "set": "school_hall",
+   "place": {
+    "head": [
+     0,
+     0,
+     0
+    ],
+    "teacher": [
+     -9,
+     1,
+     10
+    ],
+    "mia": [
+     9,
+     -1,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "teacher",
+     "do": "run",
+     "at": "w2",
+     "to": [
+      -9,
+      7
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "at": "w3",
+     "to": [
+      30,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     "w0",
+     0.7
+    ]
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "head",
+      "teacher",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -24
+    }
+   ]
+  },
+  {
+   "text": "A voice echoes from every speaker.",
+   "set": "school_hall",
+   "place": {
+    "head": [
+     0,
+     0,
+     0
+    ],
+    "hero": [
+     -10,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "hold",
+     "at": "w0",
+     "item": "microphone"
+    },
+    {
+     "who": "head",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "at": "w4",
+     "turn": 20
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "head",
+      "hero"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": 1.16,
+     "on": "head",
+     "size": "medium",
+     "height": "chest",
+     "az": -14
+    }
+   ]
+  },
+  {
+   "text": "Emergency!",
+   "set": "school_hall",
+   "place": {
+    "head": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "hold",
+     "at": "w0",
+     "item": "microphone"
+    },
+    {
+     "who": "head",
+     "do": "shock",
+     "at": "w0"
+    }
+   ],
+   "signs": [
+    {
+     "text": "EMERGENCY",
+     "over": "head",
+     "show": "w0",
+     "color": "#ef4444",
+     "z": 8
+    }
+   ],
+   "sfx": [
+    [
+     "fire_alarm",
+     "w0",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "head"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -14
+    }
+   ]
+  },
+  {
+   "text": "The first human has awakened!",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     8,
+     0
+    ],
+    "mia": [
+     -8,
+     5,
+     30
+    ],
+    "jax": [
+     8,
+     5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w0"
+    }
+   ],
+   "signs": [
+    {
+     "text": "FIRST HUMAN AWAKENED",
+     "pos": [
+      0,
+      8,
+      9
+     ],
+     "show": "w2",
+     "color": "#fde047",
+     "size": 0.9
+    }
+   ],
+   "sfx": [
+    [
+     "ui_confirm",
+     "w3",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "hero",
+      "mia",
+      "jax"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And then, every level one student in the arena falls to their knees.",
+   "set": "maze_gate",
+   "place": {
+    "hero": [
+     0,
+     3,
+     0
+    ],
+    "mia": [
+     -9,
+     7,
+     10
+    ],
+    "jax": [
+     9,
+     7,
+     -10
+    ],
+    "nora": [
+     -4.5,
+     9,
+     0
+    ],
+    "kai": [
+     4.5,
+     9,
+     0
+    ],
+    "theo": [
+     -15,
+     6,
+     20
+    ],
+    "ben": [
+     15,
+     6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sink",
+     "at": "w8",
+     "to": 1.4
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "at": "w8",
+     "to": 1.4
+    },
+    {
+     "who": "nora",
+     "do": "sink",
+     "at": "w9",
+     "to": 1.4
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w9",
+     "to": 1.4
+    },
+    {
+     "who": "theo",
+     "do": "fall",
+     "at": "w10"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "at": "w10",
+     "to": 1.4
+    },
+    {
+     "who": "hero",
+     "do": "pose",
+     "at": "w4",
+     "pose": "arms_crossed",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LV 1",
+     "over": "mia",
+     "show": "w4",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.5,
+     "on": [
+      "mia",
+      "jax",
+      "nora",
+      "kai",
+      "theo",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 8
+    },
+    {
+     "at": 2.7,
+     "on": "hero",
+     "size": "medium",
+     "height": "chest",
+     "az": -8
+    }
+   ]
+  }
+ ]
+}
